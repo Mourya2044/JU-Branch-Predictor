@@ -1,0 +1,84 @@
+year,branch,category,quota,or,cr
+2022,Computer Science & Engineering,General,HS,15,15
+2022,Electronics & Telecommunication Engineering,General,HS,65,65
+2022,Information Technology,General,HS,58,58
+2022,Electrical Engineering,General,HS,49,49
+2022,Mechanical Engineering,General,HS,72,73
+2022,Chemical Engineering,General,HS,218,323
+2022,Power Engineering,General,HS,118,120
+2022,Civil Engineering,General,HS,84,99
+2022,Metallurgical Engineering,General,HS,171,171
+2022,Production Engineering,General,HS,146,146
+2022,Printing Technology,General,HS,401,401
+2022,Construction Technology,General,HS,270,360
+2022,Food Technology & Biochemical Engineering,General,HS,346,346
+2023,Computer Science & Engineering,General,HS,5,5
+2023,Computer Science & Engineering,SC,HS,45,45
+2023,Computer Science & Engineering,ST,HS,116,116
+2023,Electronics & Telecommunication Engineering,General,HS,11,11
+2023,Electronics & Telecommunication Engineering,SC,HS,43,43
+2023,Electronics & Telecommunication Engineering,ST,HS,318,318
+2023,Information Technology,General,HS,29,29
+2023,Information Technology,SC,HS,81,81
+2023,Information Technology,ST,HS,345,568
+2023,Electrical Engineering,General,HS,52,52
+2023,Electrical Engineering,SC,HS,238,238
+2023,Electrical Engineering,ST,HS,64,64
+2023,Mechanical Engineering,General,HS,55,55
+2023,Mechanical Engineering,SC,HS,101,101
+2023,Mechanical Engineering,ST,HS,257,386
+2023,Chemical Engineering,General,HS,133,133
+2023,Chemical Engineering,SC,HS,329,329
+2023,Chemical Engineering,ST,HS,1595,1989
+2023,Power Engineering,General,HS,72,72
+2023,Power Engineering,SC,HS,274,274
+2023,Civil Engineering,General,HS,105,105
+2023,Civil Engineering,SC,HS,280,280
+2023,Civil Engineering,ST,HS,232,232
+2023,Metallurgical Engineering,General,HS,176,176
+2023,Metallurgical Engineering,SC,HS,300,300
+2023,Production Engineering,General,HS,95,95
+2023,Production Engineering,SC,HS,295,295
+2023,Printing Technology,General,HS,248,248
+2023,Printing Technology,SC,HS,538,655
+2023,Construction Technology,General,HS,197,197
+2023,Construction Technology,SC,HS,438,438
+2023,Food Technology & Biochemical Engineering,General,HS,245,245
+2023,Food Technology & Biochemical Engineering,SC,HS,473,473
+2024,Computer Science & Engineering,General,HS,49,49
+2024,Information Technology,General,HS,582,582
+2024,Electronics & Telecommunication Engineering,General,HS,849,849
+2024,Electrical Engineering,General,HS,472,472
+2024,Mechanical Engineering,General,HS,327,327
+2024,Chemical Engineering,General,HS,2074,2074
+2024,Power Engineering,General,HS,1110,1110
+2024,Civil Engineering,General,HS,1413,1413
+2024,Metallurgical Engineering,General,HS,208,208
+2024,Construction Engineering,General,HS,1614,1614
+2024,Food Technology & Biochemical Engineering,General,HS,220,220
+2024,Printing Technology,General,HS,323,323
+2024,B.Tech {Lateral} – Electronics & Instr.,General,HS,31,31
+2024,B.Tech {Lateral} – Electronics & Instr.,SC,HS,118,118
+2024,B.Tech {Lateral} – Electronics & Instr.,OBC-A,HS,1092,1092
+2025,Computer Science & Engineering,General,HS,9,9
+2025,Computer Science & Engineering,OBC-A,HS,21,21
+2025,Computer Science & Engineering,OBC-B,HS,24,24
+2025,Computer Science & Engineering,SC,HS,69,69
+2025,Information Technology,General,HS,138,138
+2025,Electrical Engineering,General,HS,1124,1124
+2025,Electronics & Telecommunication Engineering,General,HS,271,271
+2025,Mechanical Engineering,General,HS,860,860
+2025,Civil Engineering,General,HS,519,519
+2025,Chemical Engineering,General,HS,1390,1390
+2025,Production Engineering,General,HS,280,280
+2025,Power Engineering,General,HS,288,288
+2025,Metallurgical Engineering,General,HS,524,524
+2025,Construction Engineering,General,HS,525,525
+2025,Food Technology & Biochemical Engineering,General,HS,559,559
+2025,Printing Technology,General,HS,709,709
+2025,B.Tech {Lateral} – Electronics & Instr.,General,HS,46,46
+2025,B.Tech {Lateral} – Electronics & Instr.,OBC-A,HS,54,54
+2025,B.Tech {Lateral} – Electronics & Instr.,SC,HS,107,107
+2025,B.Pharma {Lateral},General,HS,4,4
+2025,B.Pharma {Lateral},OBC-A,HS,5,5
+2025,B.Pharma {Lateral},SC,HS,9,9

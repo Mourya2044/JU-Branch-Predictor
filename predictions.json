@@ -1,0 +1,866 @@
+[
+  {
+    "branch": "Computer Science & Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 258
+  },
+  {
+    "branch": "Information Technology",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 450
+  },
+  {
+    "branch": "Electronics & Telecommunication Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 691
+  },
+  {
+    "branch": "Electrical Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 753
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 882
+  },
+  {
+    "branch": "Chemical Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 1196
+  },
+  {
+    "branch": "Production Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 1443
+  },
+  {
+    "branch": "Metallurgical Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 1547
+  },
+  {
+    "branch": "Power Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 866
+  },
+  {
+    "branch": "Civil Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 1673
+  },
+  {
+    "branch": "Construction Technology",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 2234
+  },
+  {
+    "branch": "Food Technology & Bio-Chemical Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 2924
+  },
+  {
+    "branch": "Printing Engineering & Graphic Comm.",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 2908
+  },
+  {
+    "branch": "Computer Science & Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 519
+  },
+  {
+    "branch": "Information Technology",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 1132
+  },
+  {
+    "branch": "Electronics & Telecommunication Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 2048
+  },
+  {
+    "branch": "Electrical Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 3306
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 5012
+  },
+  {
+    "branch": "Chemical Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 5278
+  },
+  {
+    "branch": "Production Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 5617
+  },
+  {
+    "branch": "Metallurgical Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 7340
+  },
+  {
+    "branch": "Power Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 5783
+  },
+  {
+    "branch": "Civil Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 7504
+  },
+  {
+    "branch": "Construction Technology",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 9250
+  },
+  {
+    "branch": "Food Technology & Bio-Chemical Engineering",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 8992
+  },
+  {
+    "branch": "Printing Engineering & Graphic Comm.",
+    "category": "OBC",
+    "quota": "HS",
+    "predicted_cr": 8688
+  },
+  {
+    "branch": "Computer Science & Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 1664
+  },
+  {
+    "branch": "Information Technology",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 3385
+  },
+  {
+    "branch": "Electronics & Telecommunication Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 1908
+  },
+  {
+    "branch": "Electrical Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 6241
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 8866
+  },
+  {
+    "branch": "Chemical Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 8451
+  },
+  {
+    "branch": "Production Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 10176
+  },
+  {
+    "branch": "Metallurgical Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 11435
+  },
+  {
+    "branch": "Power Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 6749
+  },
+  {
+    "branch": "Civil Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 10443
+  },
+  {
+    "branch": "Construction Technology",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 10596
+  },
+  {
+    "branch": "Food Technology & Bio-Chemical Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 10209
+  },
+  {
+    "branch": "Printing Engineering & Graphic Comm.",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 44625
+  },
+  {
+    "branch": "Computer Science & Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 15772
+  },
+  {
+    "branch": "Information Technology",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 17162
+  },
+  {
+    "branch": "Electronics & Telecommunication Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 7310
+  },
+  {
+    "branch": "Electrical Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 32795
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 42007
+  },
+  {
+    "branch": "Chemical Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 51061
+  },
+  {
+    "branch": "Production Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 49328
+  },
+  {
+    "branch": "Metallurgical Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 52326
+  },
+  {
+    "branch": "Power Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 47902
+  },
+  {
+    "branch": "Civil Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 39814
+  },
+  {
+    "branch": "Construction Technology",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 27732
+  },
+  {
+    "branch": "Food Technology & Bio-Chemical Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 39707
+  },
+  {
+    "branch": "Printing Engineering & Graphic Comm.",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 73343
+  },
+  {
+    "branch": "Information Technology",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 1261
+  },
+  {
+    "branch": "Information Technology",
+    "category": "TFW",
+    "quota": "HS",
+    "predicted_cr": 86
+  },
+  {
+    "branch": "Electronics & Instrumentation Engg.",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 409
+  },
+  {
+    "branch": "Electronics & Instrumentation Engg.",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 1824
+  },
+  {
+    "branch": "Electrical Engineering",
+    "category": "OBC-A",
+    "quota": "HS",
+    "predicted_cr": 2014
+  },
+  {
+    "branch": "Electrical Engineering",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 3052
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "category": "TFW",
+    "quota": "HS",
+    "predicted_cr": 2216
+  },
+  {
+    "branch": "Civil Engineering",
+    "category": "OBC-A",
+    "quota": "HS",
+    "predicted_cr": 5764
+  },
+  {
+    "branch": "Civil Engineering",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 6362
+  },
+  {
+    "branch": "Power Engineering",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 4397
+  },
+  {
+    "branch": "Production Engineering",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 3234
+  },
+  {
+    "branch": "Metallurgical Engineering",
+    "category": "OBC-A",
+    "quota": "HS",
+    "predicted_cr": 6944
+  },
+  {
+    "branch": "Construction Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 189
+  },
+  {
+    "branch": "Construction Engineering",
+    "category": "OBC-A",
+    "quota": "HS",
+    "predicted_cr": 7035
+  },
+  {
+    "branch": "Construction Engineering",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 6676
+  },
+  {
+    "branch": "Food Tech & Bio-Chemical Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 5678
+  },
+  {
+    "branch": "Food Tech & Bio-Chemical Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 12556
+  },
+  {
+    "branch": "Food Tech & Bio-Chemical Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 55377
+  },
+  {
+    "branch": "Printing Engineering & Graphic Comm.",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 6853
+  },
+  {
+    "branch": "Architecture Engineering (B.Arch)",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 1
+  },
+  {
+    "branch": "Architecture Engineering (B.Arch)",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 57384
+  },
+  {
+    "branch": "Electronics & Instrumentation Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 672
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Technology",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 4682
+  },
+  {
+    "branch": "Computer Science & Engineering",
+    "category": "OBC-A",
+    "quota": "HS",
+    "predicted_cr": 2027
+  },
+  {
+    "branch": "Computer Science & Engineering",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 397
+  },
+  {
+    "branch": "Computer Science & Engineering",
+    "category": "General-PwD",
+    "quota": "HS",
+    "predicted_cr": 2613
+  },
+  {
+    "branch": "Electronics & Tele-Comm. Engg.",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 502
+  },
+  {
+    "branch": "Electronics & Tele-Comm. Engg.",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 2636
+  },
+  {
+    "branch": "Electronics & Tele-Comm. Engg.",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 18379
+  },
+  {
+    "branch": "Construction Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 10488
+  },
+  {
+    "branch": "Construction Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 42275
+  },
+  {
+    "branch": "Food Tech & Bio-Chem Engg.",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 2687
+  },
+  {
+    "branch": "Food Tech & Bio-Chem Engg.",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 10811
+  },
+  {
+    "branch": "Food Tech & Bio-Chem Engg.",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 56312
+  },
+  {
+    "branch": "Printing Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 2623
+  },
+  {
+    "branch": "Printing Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 12662
+  },
+  {
+    "branch": "Printing Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 42975
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Tech.",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 5229
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Tech.",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 13390
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Tech.",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 35478
+  },
+  {
+    "branch": "Architecture Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 14472
+  },
+  {
+    "branch": "Architecture Engineering",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 31283
+  },
+  {
+    "branch": "Architecture Engineering",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 53022
+  },
+  {
+    "branch": "Computer Science & Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 88
+  },
+  {
+    "branch": "Information Technology",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 330
+  },
+  {
+    "branch": "Electronics & Telecommunication Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 166
+  },
+  {
+    "branch": "Electronics & Instrumentation Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 380
+  },
+  {
+    "branch": "Electrical Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 566
+  },
+  {
+    "branch": "Power Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 1032
+  },
+  {
+    "branch": "Mechanical Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 834
+  },
+  {
+    "branch": "Chemical Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 1400
+  },
+  {
+    "branch": "Civil Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 1312
+  },
+  {
+    "branch": "Production Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 1538
+  },
+  {
+    "branch": "Metallurgical Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 1823
+  },
+  {
+    "branch": "Construction Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 2058
+  },
+  {
+    "branch": "Printing Engineering & Graphic Comm.",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 2631
+  },
+  {
+    "branch": "Food Technology & Bio-Chemical Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 1449
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Technology",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 1044
+  },
+  {
+    "branch": "Architecture Engineering (B.Arch)",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 5813
+  },
+  {
+    "branch": "Electronics & Tele-Communication Engg.",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 445
+  },
+  {
+    "branch": "Food Technology & Biochemical Engineering",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 2923
+  },
+  {
+    "branch": "Electronics & Tele-Communication Engg.",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 235
+  },
+  {
+    "branch": "Electronics & Instrumentation Engg.",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 342
+  },
+  {
+    "branch": "Food Technology & Biochemical Engineering",
+    "category": "General",
+    "quota": "AI",
+    "predicted_cr": 1467
+  },
+  {
+    "branch": "Information Technology",
+    "category": "OBC-A",
+    "quota": "HS",
+    "predicted_cr": 1754
+  },
+  {
+    "branch": "Information Technology",
+    "category": "General-PwD",
+    "quota": "HS",
+    "predicted_cr": 8558
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Technology",
+    "category": "OBC-A",
+    "quota": "HS",
+    "predicted_cr": 8498
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Technology",
+    "category": "OBC-B",
+    "quota": "HS",
+    "predicted_cr": 8197
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Technology",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 13366
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Technology",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 52578
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Technology",
+    "category": "General-PwD",
+    "quota": "HS",
+    "predicted_cr": 18672
+  },
+  {
+    "branch": "B.Pharm / Pharmaceutical Technology",
+    "category": "TFW",
+    "quota": "HS",
+    "predicted_cr": 4722
+  },
+  {
+    "branch": "Architecture Engineering (B.Arch)",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 87552
+  },
+  {
+    "branch": "Architecture Engineering (B.Arch)",
+    "category": "General-PwD",
+    "quota": "HS",
+    "predicted_cr": 92724
+  },
+  {
+    "branch": "BE Construction Engg. (2024 ref.)",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 2159
+  },
+  {
+    "branch": "BE Construction Engg. (2024 ref.)",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 10488
+  },
+  {
+    "branch": "BE Construction Engg. (2024 ref.)",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 42275
+  },
+  {
+    "branch": "BE Metallurgical Engg. (2024 ref.)",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 1620
+  },
+  {
+    "branch": "BE Metallurgical Engg. (2024 ref.)",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 10261
+  },
+  {
+    "branch": "BE Metallurgical Engg. (2024 ref.)",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 37713
+  },
+  {
+    "branch": "BE Printing Engg. (2024 ref.)",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 2623
+  },
+  {
+    "branch": "BE Printing Engg. (2024 ref.)",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 12662
+  },
+  {
+    "branch": "BE Printing Engg. (2024 ref.)",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 42975
+  },
+  {
+    "branch": "BE Production Engg. (2024 ref.)",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 1394
+  },
+  {
+    "branch": "BE Production Engg. (2024 ref.)",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 8374
+  },
+  {
+    "branch": "BE Production Engg. (2024 ref.)",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 36034
+  },
+  {
+    "branch": "B.Tech Food Tech & Bio-Chem (2024 ref.)",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 2687
+  },
+  {
+    "branch": "B.Tech Food Tech & Bio-Chem (2024 ref.)",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 10811
+  },
+  {
+    "branch": "B.Tech Food Tech & Bio-Chem (2024 ref.)",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 56312
+  },
+  {
+    "branch": "BE Power Engg. (2024 ref.)",
+    "category": "General",
+    "quota": "HS",
+    "predicted_cr": 1420
+  },
+  {
+    "branch": "BE Power Engg. (2024 ref.)",
+    "category": "SC",
+    "quota": "HS",
+    "predicted_cr": 7566
+  },
+  {
+    "branch": "BE Power Engg. (2024 ref.)",
+    "category": "ST",
+    "quota": "HS",
+    "predicted_cr": 39238
+  }
+]

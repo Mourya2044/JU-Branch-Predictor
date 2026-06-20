@@ -1,0 +1,259 @@
+year,branch,category,quota,round,or,cr
+2022,Computer Science & Engineering,General,HS,Final,66,81
+2022,Information Technology,General,HS,Final,210,261
+2022,Electronics & Telecommunication Engineering,General,HS,Final,214,265
+2022,Electrical Engineering,General,HS,Final,365,447
+2022,Mechanical Engineering,General,HS,Final,591,737
+2022,Chemical Engineering,General,HS,Final,815,1111
+2022,Production Engineering,General,HS,Final,894,1141
+2022,Metallurgical Engineering,General,HS,Final,1173,1475
+2022,Power Engineering,General,HS,Final,1201,1455
+2022,Civil Engineering,General,HS,Final,1241,1760
+2022,Construction Technology,General,HS,Final,1618,2234
+2022,Food Technology & Bio-Chemical Engineering,General,HS,Final,1782,2450
+2022,Printing Engineering & Graphic Comm.,General,HS,Final,1788,2718
+2022,Computer Science & Engineering,OBC,HS,Final,476,519
+2022,Information Technology,OBC,HS,Final,1065,1132
+2022,Electronics & Telecommunication Engineering,OBC,HS,Final,1911,2048
+2022,Electrical Engineering,OBC,HS,Final,3128,3306
+2022,Mechanical Engineering,OBC,HS,Final,4597,5012
+2022,Chemical Engineering,OBC,HS,Final,4622,5278
+2022,Production Engineering,OBC,HS,Final,5087,5617
+2022,Metallurgical Engineering,OBC,HS,Final,6048,7340
+2022,Power Engineering,OBC,HS,Final,5660,5783
+2022,Civil Engineering,OBC,HS,Final,5918,7504
+2022,Construction Technology,OBC,HS,Final,7110,9250
+2022,Food Technology & Bio-Chemical Engineering,OBC,HS,Final,7245,8992
+2022,Printing Engineering & Graphic Comm.,OBC,HS,Final,7564,8688
+2022,Computer Science & Engineering,SC,HS,Final,669,859
+2022,Information Technology,SC,HS,Final,1540,1884
+2022,Electronics & Telecommunication Engineering,SC,HS,Final,1764,1908
+2022,Electrical Engineering,SC,HS,Final,2494,2941
+2022,Mechanical Engineering,SC,HS,Final,3723,4581
+2022,Chemical Engineering,SC,HS,Final,4893,5684
+2022,Production Engineering,SC,HS,Final,5793,6572
+2022,Metallurgical Engineering,SC,HS,Final,7348,7949
+2022,Power Engineering,SC,HS,Final,6446,7550
+2022,Civil Engineering,SC,HS,Final,7344,8328
+2022,Construction Technology,SC,HS,Final,8328,10596
+2022,Food Technology & Bio-Chemical Engineering,SC,HS,Final,10209,10209
+2022,Printing Engineering & Graphic Comm.,SC,HS,Final,8938,10861
+2022,Computer Science & Engineering,ST,HS,Final,2963,4600
+2022,Information Technology,ST,HS,Final,5704,6758
+2022,Electronics & Telecommunication Engineering,ST,HS,Final,6828,7310
+2022,Electrical Engineering,ST,HS,Final,12550,13813
+2022,Mechanical Engineering,ST,HS,Final,15008,16843
+2022,Chemical Engineering,ST,HS,Final,16817,17547
+2022,Production Engineering,ST,HS,Final,20981,22740
+2022,Metallurgical Engineering,ST,HS,Final,23100,23100
+2022,Power Engineering,ST,HS,Final,25051,30574
+2022,Civil Engineering,ST,HS,Final,21723,28748
+2022,Construction Technology,ST,HS,Final,27732,27732
+2022,Food Technology & Bio-Chemical Engineering,ST,HS,Final,26695,39707
+2022,Printing Engineering & Graphic Comm.,ST,HS,Final,27935,54067
+2023,Computer Science & Engineering,General,HS,Final,266,266
+2023,Computer Science & Engineering,SC,HS,Final,3261,3261
+2023,Information Technology,General,HS,Final,607,607
+2023,Information Technology,OBC-B,HS,Final,1396,1396
+2023,Information Technology,TFW,HS,Final,1281,1281
+2023,Electronics & Telecommunication Engineering,General,HS,Final,624,624
+2023,Electronics & Instrumentation Engg.,General,HS,Final,955,955
+2023,Electronics & Instrumentation Engg.,OBC-B,HS,Final,1824,1824
+2023,Electrical Engineering,General,HS,Final,1163,1163
+2023,Electrical Engineering,SC,HS,Final,4408,4408
+2023,Electrical Engineering,ST,HS,Final,29050,29050
+2023,Electrical Engineering,OBC-A,HS,Final,2014,2014
+2023,Electrical Engineering,OBC-B,HS,Final,3052,3052
+2023,Mechanical Engineering,General,HS,Final,1931,1931
+2023,Mechanical Engineering,SC,HS,Final,6604,6604
+2023,Mechanical Engineering,TFW,HS,Final,2216,2216
+2023,Chemical Engineering,General,HS,Final,2388,2388
+2023,Chemical Engineering,SC,HS,Final,9909,9909
+2023,Chemical Engineering,ST,HS,Final,41530,41530
+2023,Civil Engineering,General,HS,Final,3985,3985
+2023,Civil Engineering,SC,HS,Final,13735,13735
+2023,Civil Engineering,OBC-A,HS,Final,5764,5764
+2023,Civil Engineering,OBC-B,HS,Final,6362,6362
+2023,Power Engineering,General,HS,Final,3472,3472
+2023,Power Engineering,SC,HS,Final,11724,11724
+2023,Power Engineering,OBC-B,HS,Final,4397,4397
+2023,Production Engineering,General,HS,Final,2683,2683
+2023,Production Engineering,OBC-B,HS,Final,3234,3234
+2023,Metallurgical Engineering,General,HS,Final,3680,3680
+2023,Metallurgical Engineering,SC,HS,Final,14793,14793
+2023,Metallurgical Engineering,OBC-A,HS,Final,6944,6944
+2023,Construction Engineering,General,HS,Final,6058,6058
+2023,Construction Engineering,OBC-A,HS,Final,7035,7035
+2023,Construction Engineering,OBC-B,HS,Final,6676,6676
+2023,Food Tech & Bio-Chemical Engineering,General,HS,Final,5678,5678
+2023,Food Tech & Bio-Chemical Engineering,SC,HS,Final,12556,12556
+2023,Food Tech & Bio-Chemical Engineering,ST,HS,Final,55377,55377
+2023,Printing Engineering & Graphic Comm.,General,HS,Final,6036,6036
+2023,Printing Engineering & Graphic Comm.,SC,HS,Final,19302,19302
+2023,Printing Engineering & Graphic Comm.,ST,HS,Final,58886,58886
+2023,Printing Engineering & Graphic Comm.,OBC-B,HS,Final,6853,6853
+2023,Architecture Engineering (B.Arch),General,HS,Final,40187,40187
+2023,Architecture Engineering (B.Arch),SC,HS,Final,57384,57384
+2024,Computer Science & Engineering,General,HS,Round 1,89,309
+2024,Information Technology,General,HS,Round 1,126,445
+2024,Electronics & Telecommunication Engineering,General,HS,Round 1,128,502
+2024,Electronics & Instrumentation Engineering,General,HS,Round 1,303,672
+2024,Electrical Engineering,General,HS,Round 1,301,788
+2024,Power Engineering,General,HS,Round 1,648,1420
+2024,Mechanical Engineering,General,HS,Round 1,511,1032
+2024,Chemical Engineering,General,HS,Round 1,691,1269
+2024,Civil Engineering,General,HS,Round 1,986,1855
+2024,Production Engineering,General,HS,Round 1,880,1394
+2024,Metallurgical Engineering,General,HS,Round 1,879,1620
+2024,Construction Engineering,General,HS,Round 1,1372,2159
+2024,Printing Engineering & Graphic Comm.,General,HS,Round 1,1441,2623
+2024,Food Technology & Bio-Chemical Engineering,General,HS,Round 1,1546,2687
+2024,B.Pharm / Pharmaceutical Technology,General,HS,Round 1,1585,5229
+2024,Architecture Engineering (B.Arch),General,HS,Round 1,2664,14472
+2024,Computer Science & Engineering,General,HS,Round 2,22,309
+2024,Computer Science & Engineering,OBC-A,HS,Round 2,450,2027
+2024,Computer Science & Engineering,OBC-B,HS,Round 2,223,397
+2024,Computer Science & Engineering,SC,HS,Round 2,164,1471
+2024,Computer Science & Engineering,ST,HS,Round 2,4612,10186
+2024,Computer Science & Engineering,General-PwD,HS,Round 2,2481,2613
+2024,Information Technology,General,HS,Round 2,126,445
+2024,Information Technology,SC,HS,Round 2,865,3219
+2024,Information Technology,ST,HS,Round 2,9753,17779
+2024,Electronics & Tele-Comm. Engg.,General,HS,Round 2,128,502
+2024,Electronics & Tele-Comm. Engg.,SC,HS,Round 2,758,2636
+2024,Electronics & Tele-Comm. Engg.,ST,HS,Round 2,10527,18379
+2024,Electrical Engineering,General,HS,Round 2,301,788
+2024,Electrical Engineering,SC,HS,Round 2,1818,4652
+2024,Electrical Engineering,ST,HS,Round 2,15229,24303
+2024,Mechanical Engineering,General,HS,Round 2,511,1032
+2024,Mechanical Engineering,SC,HS,Round 2,3491,6814
+2024,Mechanical Engineering,ST,HS,Round 2,12092,29425
+2024,Civil Engineering,General,HS,Round 2,986,1855
+2024,Civil Engineering,SC,HS,Round 2,4037,9850
+2024,Civil Engineering,ST,HS,Round 2,9643,34281
+2024,Chemical Engineering,General,HS,Round 2,691,1269
+2024,Chemical Engineering,SC,HS,Round 2,3698,7404
+2024,Chemical Engineering,ST,HS,Round 2,22793,35790
+2024,Power Engineering,General,HS,Round 2,648,1420
+2024,Power Engineering,SC,HS,Round 2,3989,7566
+2024,Power Engineering,ST,HS,Round 2,26856,39238
+2024,Production Engineering,General,HS,Round 2,880,1394
+2024,Production Engineering,SC,HS,Round 2,4443,8374
+2024,Production Engineering,ST,HS,Round 2,29239,36034
+2024,Metallurgical Engineering,General,HS,Round 2,879,1620
+2024,Metallurgical Engineering,SC,HS,Round 2,5549,10261
+2024,Metallurgical Engineering,ST,HS,Round 2,29605,37713
+2024,Construction Engineering,General,HS,Round 2,1372,2159
+2024,Construction Engineering,SC,HS,Round 2,8240,10488
+2024,Construction Engineering,ST,HS,Round 2,35838,42275
+2024,Food Tech & Bio-Chem Engg.,General,HS,Round 2,1546,2687
+2024,Food Tech & Bio-Chem Engg.,SC,HS,Round 2,8105,10811
+2024,Food Tech & Bio-Chem Engg.,ST,HS,Round 2,31648,56312
+2024,Printing Engineering,General,HS,Round 2,1441,2623
+2024,Printing Engineering,SC,HS,Round 2,8298,12662
+2024,Printing Engineering,ST,HS,Round 2,41161,42975
+2024,B.Pharm / Pharmaceutical Tech.,General,HS,Round 2,1585,5229
+2024,B.Pharm / Pharmaceutical Tech.,SC,HS,Round 2,3152,13390
+2024,B.Pharm / Pharmaceutical Tech.,ST,HS,Round 2,21718,35478
+2024,Architecture Engineering,General,HS,Round 2,2664,14472
+2024,Architecture Engineering,SC,HS,Round 2,10772,31283
+2024,Architecture Engineering,ST,HS,Round 2,33404,53022
+2024,Computer Science & Engineering,General,AI,Round 2,57,57
+2024,Information Technology,General,AI,Round 2,176,176
+2024,Electronics & Telecommunication Engineering,General,AI,Round 2,166,166
+2024,Electronics & Instrumentation Engineering,General,AI,Round 2,380,380
+2024,Electrical Engineering,General,AI,Round 2,435,435
+2024,Power Engineering,General,AI,Round 2,707,707
+2024,Mechanical Engineering,General,AI,Round 2,665,665
+2024,Chemical Engineering,General,AI,Round 2,816,816
+2024,Civil Engineering,General,AI,Round 2,1131,1131
+2024,Production Engineering,General,AI,Round 2,964,964
+2024,Metallurgical Engineering,General,AI,Round 2,961,961
+2024,Construction Engineering,General,AI,Round 2,1288,1288
+2024,Printing Engineering & Graphic Comm.,General,AI,Round 2,1347,1347
+2024,Food Technology & Bio-Chemical Engineering,General,AI,Round 2,1449,1449
+2024,B.Pharm / Pharmaceutical Technology,General,AI,Round 2,3904,3904
+2024,Architecture Engineering (B.Arch),General,AI,Round 2,2811,2811
+2025,Computer Science & Engineering,General,HS,Round 1,70,202
+2025,Information Technology,General,HS,Round 1,226,414
+2025,Electronics & Tele-Communication Engg.,General,HS,Round 1,242,445
+2025,Electronics & Instrumentation Engg.,General,HS,Round 1,343,591
+2025,Electrical Engineering,General,HS,Round 1,453,740
+2025,Power Engineering,General,HS,Round 1,880,1386
+2025,Mechanical Engineering,General,HS,Round 1,719,1010
+2025,Chemical Engineering,General,HS,Round 1,1014,1406
+2025,Civil Engineering,General,HS,Round 1,1217,2136
+2025,Production Engineering,General,HS,Round 1,1277,1651
+2025,Metallurgical Engineering,General,HS,Round 1,1409,1970
+2025,Construction Engineering,General,HS,Round 1,1639,2388
+2025,Printing Engineering & Graphic Comm.,General,HS,Round 1,2081,3453
+2025,Food Technology & Biochemical Engineering,General,HS,Round 1,1690,2923
+2025,B.Pharm / Pharmaceutical Technology,General,HS,Round 1,2582,4641
+2025,Architecture Engineering (B.Arch),General,HS,Round 1,3406,10672
+2025,Computer Science & Engineering,General,AI,Round 1,29,67
+2025,Information Technology,General,AI,Round 1,215,225
+2025,Electronics & Tele-Communication Engg.,General,AI,Round 1,80,235
+2025,Electronics & Instrumentation Engg.,General,AI,Round 1,328,342
+2025,Electrical Engineering,General,AI,Round 1,384,451
+2025,Power Engineering,General,AI,Round 1,679,825
+2025,Mechanical Engineering,General,AI,Round 1,336,671
+2025,Chemical Engineering,General,AI,Round 1,716,1012
+2025,Civil Engineering,General,AI,Round 1,936,1213
+2025,Production Engineering,General,AI,Round 1,939,1192
+2025,Metallurgical Engineering,General,AI,Round 1,1268,1362
+2025,Construction Engineering,General,AI,Round 1,1429,1575
+2025,Printing Engineering & Graphic Comm.,General,AI,Round 1,1594,1889
+2025,Food Technology & Biochemical Engineering,General,AI,Round 1,1455,1467
+2025,B.Pharm / Pharmaceutical Technology,General,AI,Round 1,842,2462
+2025,Architecture Engineering (B.Arch),General,AI,Round 1,2767,3189
+2025,Computer Science & Engineering,General,AI,Round 2,70,78
+2025,Information Technology,General,AI,Round 2,254,281
+2025,Electronics & Tele-Communication Engg.,General,AI,Round 2,242,250
+2025,Electronics & Instrumentation Engg.,General,AI,Round 2,409,409
+2025,Electrical Engineering,General,AI,Round 2,496,550
+2025,Power Engineering,General,AI,Round 2,845,914
+2025,Mechanical Engineering,General,AI,Round 2,693,828
+2025,Chemical Engineering,General,AI,Round 2,1133,1204
+2025,Civil Engineering,General,AI,Round 2,1217,1230
+2025,Production Engineering,General,AI,Round 2,1268,1310
+2025,Metallurgical Engineering,General,AI,Round 2,1416,1422
+2025,Construction Engineering,General,AI,Round 2,1594,1771
+2025,Printing Engineering & Graphic Comm.,General,AI,Round 2,1954,2089
+2025,Food Technology & Biochemical Engineering,General,AI,Round 2,1690,1833
+2025,B.Pharm / Pharmaceutical Technology,General,AI,Round 2,2486,2486
+2025,Architecture Engineering (B.Arch),General,AI,Round 2,5435,5435
+2025,Computer Science & Engineering,General,HS,Round 2,202,238
+2025,Information Technology,General,HS,Round 2,414,469
+2025,Information Technology,OBC-A,HS,Round 2,1415,1754
+2025,Information Technology,OBC-B,HS,Round 2,835,1306
+2025,Information Technology,SC,HS,Round 2,2332,2912
+2025,Information Technology,ST,HS,Round 2,13353,13591
+2025,Information Technology,General-PwD,HS,Round 2,8558,8558
+2025,Information Technology,TFW,HS,Round 2,484,484
+2025,B.Pharm / Pharmaceutical Technology,General,HS,Round 2,4641,5270
+2025,B.Pharm / Pharmaceutical Technology,OBC-A,HS,Round 2,6806,8498
+2025,B.Pharm / Pharmaceutical Technology,OBC-B,HS,Round 2,6033,8197
+2025,B.Pharm / Pharmaceutical Technology,SC,HS,Round 2,12033,13366
+2025,B.Pharm / Pharmaceutical Technology,ST,HS,Round 2,21919,52578
+2025,B.Pharm / Pharmaceutical Technology,General-PwD,HS,Round 2,18672,18672
+2025,B.Pharm / Pharmaceutical Technology,TFW,HS,Round 2,4025,4722
+2025,Architecture Engineering (B.Arch),ST,HS,Round 2,87552,87552
+2025,Architecture Engineering (B.Arch),General-PwD,HS,Round 2,92724,92724
+2025,BE Construction Engg. (2024 ref.),General,HS,Round 2,2159,2159
+2025,BE Construction Engg. (2024 ref.),SC,HS,Round 2,10488,10488
+2025,BE Construction Engg. (2024 ref.),ST,HS,Round 2,42275,42275
+2025,BE Metallurgical Engg. (2024 ref.),General,HS,Round 2,1620,1620
+2025,BE Metallurgical Engg. (2024 ref.),SC,HS,Round 2,10261,10261
+2025,BE Metallurgical Engg. (2024 ref.),ST,HS,Round 2,37713,37713
+2025,BE Printing Engg. (2024 ref.),General,HS,Round 2,2623,2623
+2025,BE Printing Engg. (2024 ref.),SC,HS,Round 2,12662,12662
+2025,BE Printing Engg. (2024 ref.),ST,HS,Round 2,42975,42975
+2025,BE Production Engg. (2024 ref.),General,HS,Round 2,1394,1394
+2025,BE Production Engg. (2024 ref.),SC,HS,Round 2,8374,8374
+2025,BE Production Engg. (2024 ref.),ST,HS,Round 2,36034,36034
+2025,B.Tech Food Tech & Bio-Chem (2024 ref.),General,HS,Round 2,2687,2687
+2025,B.Tech Food Tech & Bio-Chem (2024 ref.),SC,HS,Round 2,10811,10811
+2025,B.Tech Food Tech & Bio-Chem (2024 ref.),ST,HS,Round 2,56312,56312
+2025,BE Power Engg. (2024 ref.),General,HS,Round 2,1420,1420
+2025,BE Power Engg. (2024 ref.),SC,HS,Round 2,7566,7566
+2025,BE Power Engg. (2024 ref.),ST,HS,Round 2,39238,39238
